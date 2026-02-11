@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMI Calculator - Simple Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">BMI Healthy Life</a>
+      <ul class="nav-links">
+        <li><a href="#intro">Giới thiệu</a></li>
+        <li><a href="#table">Bảng BMI</a></li>
+        <li><a href="#calculator">Tính BMI</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <span class="tag">Health & Nutrition</span>
+      <h1>Kiểm tra chỉ số BMI nhanh chóng</h1>
+      <p>
+        BMI (Body Mass Index) là chỉ số khối cơ thể giúp ước lượng tình trạng cân nặng
+        dựa trên chiều cao và cân nặng. Đây là công cụ đơn giản để theo dõi sức khỏe tổng quát.
+      </p>
+      <p>
+        Kết hợp BMI với chế độ ăn uống hợp lý, tập luyện đều đặn và thăm khám định kỳ
+        sẽ giúp bạn kiểm soát cân nặng tốt hơn.
+      </p>
+    </div>
+    <img
+      class="hero-img"
+      src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200&auto=format&fit=crop"
+      alt="Healthy food"
+    />
+  </section>
+
+  <!-- MAIN -->
+  <main class="main">
+    <!-- INTRO CARD -->
+    <section class="card" id="intro">
+      <h2>BMI là gì và vai trò của BMI?</h2>
+      <p>
+        <strong>BMI = cân nặng (kg) / [chiều cao (m)]²</strong>.
+      </p>
+      <ul>
+        <li>Giúp đánh giá nhanh mức độ gầy, bình thường, thừa cân hay béo phì.</li>
+        <li>Hỗ trợ xây dựng mục tiêu ăn uống và luyện tập.</li>
+        <li>Là chỉ số tham khảo ban đầu, không thay thế chẩn đoán y khoa chuyên sâu.</li>
+      </ul>
+      <p class="mt-10">
+        Lưu ý: BMI không phản ánh đầy đủ tỷ lệ mỡ/cơ, vì vậy nên kết hợp thêm vòng eo,
+        % mỡ cơ thể và tư vấn chuyên gia khi cần.
+      </p>
+    </section>
+
+    <!-- BMI TABLE -->
+    <section class="card" id="table">
+      <h2>Bảng đối chiếu BMI (chuẩn người châu Á)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Khoảng BMI</th>
+            <th>Phân loại</th>
+            <th>Gợi ý</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>&lt; 18.5</td>
+            <td>Thiếu cân</td>
+            <td>Tăng cường dinh dưỡng, tập sức mạnh</td>
+          </tr>
+          <tr>
+            <td>18.5 - 22.9</td>
+            <td>Bình thường</td>
+            <td>Duy trì lối sống lành mạnh</td>
+          </tr>
+          <tr>
+            <td>23.0 - 24.9</td>
+            <td>Thừa cân</td>
+            <td>Điều chỉnh calo, tăng vận động</td>
+          </tr>
+          <tr>
+            <td>&ge; 25.0</td>
+            <td>Béo phì</td>
+            <td>Giảm cân có kế hoạch, theo dõi y khoa</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- FORM CARD -->
+    <section class="card full-width" id="calculator">
+      <h2>Form tính BMI</h2>
+
+      <div class="form-group">
+        <label for="weight">Cân nặng (kg)</label>
+        <input type="number" id="weight" placeholder="Ví dụ: 60" min="1" step="0.1" />
+      </div>
+
+      <div class="form-group">
+        <label for="height">Chiều cao (cm)</label>
+        <input type="number" id="height" placeholder="Ví dụ: 170" min="50" step="0.1" />
+      </div>
+
+      <button class="btn" id="calcBtn">Tính BMI</button>
+
+      <div class="result" id="result">
+        Nhập cân nặng và chiều cao, sau đó nhấn <strong>Tính BMI</strong>.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 BMI Healthy Life 
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
